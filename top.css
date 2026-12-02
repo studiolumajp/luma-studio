@@ -294,3 +294,41 @@
 .l8top .rv-more a{font-weight:700}
 .l8top .rv-card + .rv-card{margin-top:16px}
 @media (max-width:760px){.l8top .rv-card{padding:22px 18px}.l8top .rv-quote{font-size:16px}}
+
+/* 2026-12-01 トップ作り直し: HERO のサービスカード (案4 スライド連動) */
+.l8top .hx-cards{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:6px;padding:0}
+.l8top .hc{position:relative;display:grid;height:100%;padding-top:3px;border:1px solid var(--rule);border-radius:10px;background:var(--bg);text-decoration:none;color:var(--ink);overflow:hidden;transition:border-color .2s,box-shadow .2s}
+.l8top .hc::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--rule);transition:background .3s}
+.l8top .hc:hover,.l8top .hc:focus-visible{box-shadow:0 4px 14px rgba(31,42,51,.08)}
+.l8top .hc.on,.l8top .hc:hover{border-color:var(--blue)}
+.l8top .hc.on::before,.l8top .hc:hover::before{background:var(--blue)}
+.l8top .hc.on .hx-lt,.l8top .hc:hover .hx-lt{color:var(--blue)}
+.l8top .hc-b{display:grid;gap:2px;padding:10px 12px 12px;align-content:start}
+.l8top .hc .hx-ln{font-size:12px}
+.l8top .hc .hx-lt{font-size:14px;line-height:1.45;text-decoration:none}
+.l8top .hc .hx-lm{font-size:12px;text-align:left}
+
+/* HERO 直下の CTA */
+.l8top .hx-cta{background:var(--surface);border-bottom:1px solid var(--rule);padding:20px 0}
+.l8top .hx-cta-in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px}
+.l8top .hx-cta-t{margin:0;font-weight:700;color:var(--ink)}
+.l8top .btn.ghost{background:var(--bg);color:var(--blue);border:1px solid var(--blue)}
+.l8top .btn.ghost:hover{background:var(--alt);color:var(--blue-hover)}
+@media (min-width:761px) and (max-width:1080px){.l8top .hx-cards{grid-template-columns:1fr}}
+@media (max-width:760px){.l8top .hx-cta-in{flex-direction:column;align-items:stretch}.l8top .hx-cta .act{flex-direction:column;align-items:stretch}.l8top .hx-cta .btn{width:100%}}
+
+/* LUMA Path のエリア (各エリアへのリンク) */
+.l8top .l1-chips{gap:8px}
+.l8top .l1-chips a{display:inline-flex;align-items:center;min-height:36px;border:1px solid var(--rule);border-radius:999px;padding:6px 14px;font-size:15px;line-height:1.3;color:var(--ink);text-decoration:none;transition:border-color .2s,color .2s}
+.l8top .l1-chips a:hover,.l8top .l1-chips a:focus-visible{border-color:var(--blue);color:var(--blue)}
+
+/* 口コミを横並び2つ */
+.l8top .rv-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+.l8top .rv-grid .rv-card{max-width:none;margin:0}
+@media (max-width:760px){.l8top .rv-grid{grid-template-columns:1fr}}
+
+/* サービス一覧: ラベルを h3 のサブタイトルに (2026-12-02 案3) */
+.l8top h3.sv-k{margin:-6px 0 4px;font-size:clamp(18px,1.8vw,20px);line-height:1.4;font-weight:700;color:var(--blue)}
+/* ボタンが2つ並ぶ箇所: 両方とも枠付き (2026-12-02) */
+.l8top .btn:not(.ghost){border:1px solid var(--blue)}
+.l8top .btn:not(.ghost):hover{border-color:var(--blue-hover)}

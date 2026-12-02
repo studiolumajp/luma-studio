@@ -1757,3 +1757,31 @@ header.l8-hero, .l8-hero {
       var(--l8-photo-sm, var(--l8-photo, linear-gradient(135deg, var(--navy), var(--accent)))) center / cover no-repeat !important;
   }
 }
+
+/* ── 見出しの下のサブタイトル (2026-12-02) ───────────
+   旧 eyebrow を h2 の下の h3.sub-h / h1 の下の h2.sub-h1 に置き換えた。トップ (top.css .sv-k) と同じ値 */
+h2:has(+ .sub-h), .sp-head:has(+ .sub-h) { margin-bottom: 6px !important; }
+h1:has(+ .sub-h1) { margin-bottom: 10px !important; }
+h3.sub-h, h2.sub-h1 {
+  font-family: var(--font-label); font-weight: 700; color: var(--accent-2);
+  letter-spacing: 0; text-transform: none; line-height: 1.4;
+}
+h3.sub-h { font-size: clamp(18px, 1.8vw, 20px); margin: 0 0 16px; }
+h2.sub-h1 { font-size: clamp(18px, 2vw, 22px); margin: 0 0 20px; }
+.section-invert h3.sub-h, .section-invert h2.sub-h1,
+.cta-big h3.sub-h, .hero--photo h2.sub-h1, .l8-hero h2.sub-h1 { color: var(--accent-2-light); }
+
+/* ── ボタンが並ぶ箇所は両方とも枠付き (2026-12-02) ───
+   2つ目のボタン (btn-secondary / 並んだ btn-line) は白地・青枠・青文字。写真や濃い帯の上は既存の指定が優先される */
+.btn-secondary { background: #FFFFFF; color: var(--accent-2); border-color: var(--accent-2); }
+.btn-secondary:hover { background: #EEF2F5; color: var(--cta-hover); border-color: var(--cta-hover); }
+.btn-primary ~ .btn-line, .btn-line:has(~ .btn-primary) { background: #FFFFFF; color: var(--accent-2); border-color: var(--accent-2); }
+.btn-primary ~ .btn-line:hover, .btn-line:has(~ .btn-primary):hover { background: #EEF2F5; color: var(--cta-hover); border-color: var(--cta-hover); }
+.hero--photo .btn-primary ~ .btn-line, .hero--photo .btn-line:has(~ .btn-primary),
+.section-invert .btn-primary ~ .btn-line, .section-invert .btn-line:has(~ .btn-primary) {
+  background: transparent; color: #FFFFFF; border-color: rgba(255, 255, 255, 0.6);
+}
+.hero--photo .btn-primary ~ .btn-line:hover, .hero--photo .btn-line:has(~ .btn-primary):hover,
+.section-invert .btn-primary ~ .btn-line:hover, .section-invert .btn-line:has(~ .btn-primary):hover {
+  background: rgba(255, 255, 255, 0.14); color: #FFFFFF; border-color: #FFFFFF;
+}
