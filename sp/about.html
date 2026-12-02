@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+
+<html id="html-root" lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/><script src="/sp-route.js?v=sp1"></script>
+
+<meta content="#1F2A33" name="theme-color"/>
+<meta content="light only" name="color-scheme"/>
+<!-- ── PRIMARY SEO META ── -->
+<title>About me | LUMA 代表</title>
+<meta content="LUMA 代表のプロフィールです。15歳で渡豪し、ブリスベンで9年を過ごした日英バイリンガルです。記念撮影、S.League 健康麻雀、ガイドツアー、Web・SNS・アプリ制作を一人で担当しております。" name="description"/>
+<meta content="LUMA 代表,バイリンガル,ブリスベン 留学,横浜,日英 バイリンガル" name="keywords"/>
+<meta content="LUMA" name="author"/>
+<meta content="index, follow, max-image-preview:large" name="robots"/>
+<link href="https://studio-lumadesign.com/about" rel="canonical"/>
+
+<!-- ── hreflang ── -->
+<link href="https://studio-lumadesign.com/sp/about" hreflang="ja" rel="alternate"/>
+<link href="https://studio-lumadesign.com/sp/en/about" hreflang="en" rel="alternate"/>
+<link href="https://studio-lumadesign.com/sp/about" hreflang="x-default" rel="alternate"/>
+<!-- ── Open Graph ── -->
+<meta content="profile" property="og:type"/>
+<meta content="https://studio-lumadesign.com/about" property="og:url"/>
+<meta content="About me | LUMA 代表" property="og:title"/>
+<meta content="オーストラリアで9年を過ごした日英バイリンガルです。記念撮影、S.League 健康麻雀、ガイドツアー、Web・SNS・アプリ制作を担当しております。" property="og:description"/>
+<meta content="https://studio-lumadesign.com/og-image.jpg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="環境が変われば、人生は変わる。" property="og:image:alt"/>
+<meta content="ja_JP" property="og:locale"/>
+<meta content="LUMA" property="og:site_name"/>
+<!-- ── Twitter Card ── -->
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="@s_league_Japan" name="twitter:site"/>
+<meta content="About me | LUMA 代表" name="twitter:title"/>
+<meta content="LUMA 代表のプロフィール。オーストラリア9年のバイリンガル。" name="twitter:description"/>
+<meta content="https://studio-lumadesign.com/og-image.jpg" name="twitter:image"/>
+<!-- ── Performance ── -->
+<link as="font" crossorigin="" href="/fonts/urbanist-400.woff2" rel="preload" type="font/woff2"/>
+<link href="../fonts/noto-sans-jp.css?v=gdpr1" rel="stylesheet"/>
+<!-- ── JSON-LD: Person + BreadcrumbList ── -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://studio-lumadesign.com/#representative",
+      "name": "LUMA 代表",
+      "jobTitle": "LUMA 代表 / S.League 主宰",
+      "worksFor": {"@id": "https://studio-lumadesign.com/#business"},
+      "knowsLanguage": ["ja", "en"],
+      "homeLocation": {"@type": "Place", "name": "横浜市"},
+      "url": "https://studio-lumadesign.com/about",
+      "image": "https://studio-lumadesign.com/profile.jpg",
+      "sameAs": [
+        "https://www.instagram.com/luma_frame.jp",
+        "https://x.com/s_league_Japan"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://studio-lumadesign.com/"},
+        {"@type": "ListItem", "position": 2, "name": "About me", "item": "https://studio-lumadesign.com/about"}
+      ]
+    }
+  ]
+}
+</script>
+<!-- GA4 -->
+<script src="../consent.js?v=gdpr1"></script>
+<link href="../shared.css?v=l8j" rel="stylesheet"/><link href="../sp.css?v=sp1" rel="stylesheet"/>
+<style id="page-overrides">
+  /* ── About page layout ── */
+  .about-hero { padding: 64px 0 48px; }
+  .about-hero .hero-meta {
+    font-family: var(--font-mono); font-size: 12px;
+    color: var(--text-soft); letter-spacing: 0.08em; text-transform: uppercase;
+    margin-bottom: 12px; display: inline-block;
+  }
+  .about-hero h1 .accent {
+    background: linear-gradient(120deg, var(--accent), var(--accent-2));
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .about-hero .sub {
+    font-size: clamp(16px, 1.4vw, 18px); color: var(--text-muted);
+    max-width: 640px; margin-top: 16px;
+  }
+
+  /* ── Profile grid (photo + bio) ── */
+  .about-grid {
+    display: grid; grid-template-columns: 1fr 1.4fr; gap: 56px; align-items: start;
+    margin-top: 40px;
+  }
+  .about-photo {
+    border-radius: var(--radius-lg); overflow: hidden;
+    background: var(--bg-soft); border: 1px solid var(--border);
+    aspect-ratio: 1 / 1;
+  }
+  .about-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .about-bio h3 { margin-bottom: 12px; }
+  .about-bio p { color: var(--text-muted); line-height: 1.85; margin-bottom: 16px; }
+  .about-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+  .about-tag {
+    padding: 6px 14px; border: 1px solid var(--border); border-radius: 999px;
+    font-size: 13px; color: var(--text-muted); background: var(--surface);
+  }
+  @media (max-width: 880px) {
+    .about-grid { grid-template-columns: 1fr; gap: 32px; }
+    .about-photo { max-width: 360px; }
+  }
+
+  /* ── Timeline ── */
+  .timeline { display: flex; flex-direction: column; gap: 0; margin-top: 32px; }
+  .timeline-item {
+    display: grid; grid-template-columns: 120px 1fr; gap: 24px;
+    padding: 24px 0; border-top: 1px solid var(--border);
+  }
+  .timeline-item:last-child { border-bottom: 1px solid var(--border); }
+  .timeline-year {
+    font-family: var(--font-mono); font-size: 14px; color: var(--accent);
+    font-weight: 600; letter-spacing: 0.04em;
+  }
+  .timeline-body h4 { font-size: 17px; margin-bottom: 6px; }
+  .timeline-body p { color: var(--text-muted); font-size: 14px; line-height: 1.6; margin: 0; }
+  @media (max-width: 640px) {
+    .timeline-item { grid-template-columns: 1fr; gap: 8px; }
+  }
+
+  /* ── Values cards ── */
+  .values-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 32px;
+  }
+  .value-card {
+    background: var(--surface); padding: 32px;
+    border: 1px solid var(--border); border-radius: var(--radius-lg);
+    box-shadow: 0 1px 2px rgba(31, 42, 51,0.05), 0 8px 24px -12px rgba(31, 42, 51,0.18);
+    transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+    display: flex; flex-direction: column; gap: 12px;
+  }
+  .value-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); border-color: var(--border-strong); }
+  .value-card .value-icon { font-size: 28px; }
+  .value-card h4 { font-size: 18px; margin: 0; }
+  .value-card p { color: var(--text-muted); font-size: 14px; line-height: 1.6; margin: 0; }
+  @media (max-width: 880px) { .values-grid { grid-template-columns: 1fr; } }
+
+  /* ── My Story (interactive accordion) ── */
+  #story { background: var(--bg-soft); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+  .story-lead {
+    max-width: 720px; color: var(--text-muted); font-size: 16px; line-height: 1.9;
+    margin: 0 0 8px;
+  }
+  .story-note {
+    display: inline-block; max-width: 720px; font-size: 14px; line-height: 1.8;
+    color: var(--text-muted); background: var(--bg-soft);
+    border: 1px solid var(--border-strong); border-radius: 12px;
+    padding: 10px 16px; margin-bottom: 24px;
+  }
+  .story-chapters { max-width: 760px; display: flex; flex-direction: column; gap: 12px; }
+  .story-ch {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: var(--radius-lg); overflow: hidden;
+    transition: border-color .2s, box-shadow .2s;
+  }
+  .story-ch[open] { border-color: var(--border-strong); box-shadow: var(--shadow-sm); }
+  .story-ch summary {
+    list-style: none; cursor: pointer; padding: 22px 26px;
+    display: flex; align-items: center; gap: 18px;
+    font-weight: 700; font-size: clamp(17px, 1.8vw, 20px); color: var(--text);
+  }
+  .story-ch summary::-webkit-details-marker { display: none; }
+  .story-ch .ch-num {
+    font-family: var(--font-mono); font-size: 13px; font-weight: 700;
+    color: var(--accent); border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
+    border-radius: 999px; padding: 4px 11px; flex-shrink: 0;
+  }
+  .story-ch .ch-title { flex: 1; }
+  .story-ch .ch-sub { display: block; font-size: 13px; font-weight: 500; color: var(--text-soft); margin-top: 3px; }
+  .story-ch .ch-caret { color: var(--text-soft); transition: transform .25s; flex-shrink: 0; font-size: 14px; }
+  .story-ch[open] .ch-caret { transform: rotate(180deg); }
+  .story-ch .ch-body { padding: 0 26px 26px; }
+  .story-ch .ch-body p { color: var(--text-muted); font-size: 15px; line-height: 1.95; margin: 0 0 16px; }
+  .story-ch .ch-body p:last-child { margin-bottom: 0; }
+  .story-ch .ch-body strong { color: var(--text); }
+  .story-ch .ch-body em { font-style: normal; color: var(--accent); font-weight: 600; }
+  @media (max-width: 640px) {
+    .story-ch summary { padding: 18px 18px; gap: 12px; }
+    .story-ch .ch-body { padding: 0 18px 20px; }
+  }
+</style>
+<style id="hero-height">
+  /* HERO の高さを撮影地ページ(.photo-hero)と contact に合わせ、文字を上下の真ん中に (2026-10-03) */
+  header.about-hero.l8-hero { align-items: center; padding: 48px 0; }
+  @media (min-width: 761px) { header.about-hero.l8-hero { min-height: clamp(420px, 39vw, 600px); } }
+</style>
+<link href="../motion.css?v=157a" rel="stylesheet"/>
+<link href="../favicon.ico" rel="icon" sizes="48x48"/>
+<link href="../icon.svg" rel="icon" type="image/svg+xml"/>
+<link href="../apple-touch-icon.png" rel="apple-touch-icon"/>
+</head>
+<body id="body-root">
+<a class="skip-link" href="#home">メインコンテンツへスキップ</a>
+<!-- ════ NAV ════ -->
+<header class="sp-hd"><a aria-label="LUMA" class="sp-logo" href="./">LUMA</a><button aria-controls="sp-menu" aria-expanded="false" class="sp-mbtn" type="button">メニュー</button></header><nav aria-label="Main" class="sp-menu" id="sp-menu"><ul><li><a href="./services/">サービス一覧</a></li><li><a href="./services/tour">海外ゲスト向けのパーソナライズドガイドツアー</a></li><li><a href="./services/photo">記念撮影・ポートレート</a></li><li><a href="./s-league/">S.League 麻雀大会</a></li><li><a href="./services/web">Web・SNS・アプリ制作</a></li><li><a href="./blog/">撮影ノート</a></li><li><a href="./news/">ニュース</a></li><li><a href="./about">About me</a></li><li><a href="./#faq">FAQ</a></li><li><a href="./en/about">EN</a></li><li><a class="sp-cta" href="./contact">無料相談</a></li><li><a href="https://lin.ee/YetEeTz" rel="noopener noreferrer" target="_blank">LINE で相談</a></li></ul></nav>
+<!-- ════ BREADCRUMB ════ -->
+<nav aria-label="パンくずリスト" class="breadcrumb">
+<ol>
+<li><a href="./">ホーム</a></li>
+<li aria-current="page">About me</li>
+</ol>
+</nav>
+<!-- ════ HERO ════ -->
+<header class="hero l8-hero about-hero h5p" id="home" style="--l8-photo:image-set(url('../images/hero/yokohama-minatomirai-sunset-panorama-1920.webp') type('image/webp'), url('../images/hero/yokohama-minatomirai-sunset-panorama-1920.jpg') type('image/jpeg'));--l8-photo-sm:image-set(url('../images/hero/yokohama-minatomirai-sunset-panorama-960.webp') type('image/webp'), url('../images/hero/yokohama-minatomirai-sunset-panorama-960.jpg') type('image/jpeg'))" tabindex="-1">
+<div class="container">
+<span class="eyebrow">About me / LUMA 代表</span>
+<p aria-hidden="true" class="giant">About<em>.</em></p>
+<h1 class="hero-title" style="margin-top:18px;">
+      環境が変われば、<br/>
+<span class="accent">人生は変わる</span>。
+    </h1>
+<p class="sub">
+      15歳でオーストラリアへ渡りました。ブリスベンで過ごした9年が、いまの仕事のほとんどをつくっています。記念撮影、健康麻雀のコミュニティ、海外からお越しになる方の観光案内、Web・SNS・アプリの制作といった4つの仕事を、東京・横浜から私ひとりで行っております。
+    </p>
+</div>
+</header>
+<!-- ════ PROFILE ════ -->
+<section aria-labelledby="profile-heading" data-sp-i="0" id="profile">
+<div class="container">
+<div class="section-head reveal">
+<h2 id="profile-heading">私について</h2>
+<h3 class="sub-h">Profile</h3>
+</div>
+<div class="about-grid reveal">
+<div class="about-photo">
+<picture><source srcset="../profile.webp" type="image/webp"/><img alt="LUMA 代表のポートレート" height="560" loading="lazy" src="../profile.jpg" width="560"/></picture>
+</div>
+<div class="about-bio">
+<h3>愛知県生まれ、東京・横浜が拠点</h3>
+<p>
+          15歳のとき、母に背中を押されて、言葉も文化もわからないままオーストラリアのブリスベンへ行きました。中学3年から帰国までの9年をそこで過ごし、通っていた大学で働いた経験もあります。その9年で身についたのは3つです。自分から話すこと。間違いを怖がらないこと。人との関わりをやめないこと。異文化理解と異文化交流は、いまも私の強みです。
+        </p>
+<p>
+          2020年3月に帰国してからは、英語を教えたり、写真を撮ったりしてきました。人が集まる場もつくっています。2022年に始めた健康麻雀のコミュニティ「S.League」は、4年で25回を数えました。気づけば、のべ379名が集まる場になっていました。
+        </p>
+<p>
+          言葉と体験で、その人の自信を支える。それが LUMA で私が目指していることです。いずれのサービスも、最初から最後まで私が担当いたします。
+        </p>
+<div class="about-tags">
+<span class="about-tag">オーストラリアで9年</span>
+<span class="about-tag"><svg aria-hidden="true" class="i" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24"><path d="M12 3v18"></path> <path d="M3 12h18"></path> <rect height="18" rx="2" width="18" x="3" y="3"></rect></svg> 健康麻雀コミュニティ運営</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ════ TIMELINE ════ -->
+<section aria-labelledby="timeline-heading" data-sp-i="1" id="timeline">
+<div class="container">
+<div class="section-head reveal">
+<h2 id="timeline-heading">ここまでの道のり</h2>
+<h3 class="sub-h">Timeline</h3>
+<p>愛知の小さな町を出て、ブリスベン、東京、そして横浜へ。</p>
+</div>
+<div class="timeline reveal">
+<div class="timeline-item">
+<div class="timeline-year">2011年1月</div>
+<div class="timeline-body">
+<h4>15歳でオーストラリアへ</h4>
+<p>ブリスベンに留学。英語もほとんど話せないところからのスタートでした。</p>
+</div>
+</div>
+<div class="timeline-item">
+<div class="timeline-year">2011〜2020</div>
+<div class="timeline-body">
+<h4>ブリスベンで9年</h4>
+<p>高校、大学、現地での仕事。英語も、ものの見方も、この9年で変わりました。</p>
+</div>
+</div>
+<div class="timeline-item">
+<div class="timeline-year">2020年3月</div>
+<div class="timeline-body">
+<h4>日本へ帰る</h4>
+<p>オーストラリアを離れて帰国。自分ひとりで何ができるか考えはじめました。</p>
+</div>
+</div>
+<div class="timeline-item">
+<div class="timeline-year">2022年7月</div>
+<div class="timeline-body">
+<h4>S.League を始める</h4>
+<p>東京でノーレートの健康麻雀トーナメントを立ち上げました。これまでに、のべ379名にご参加いただいております。</p>
+</div>
+</div>
+<div class="timeline-item">
+<div class="timeline-year">2026年2月</div>
+<div class="timeline-body">
+<h4>LUMA を始める</h4>
+<p>「Clarity by Design / Illuminate Your Confidence」を掲げて、4つのサービスをひとりで始めました。</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ════ VALUES ════ -->
+<section aria-labelledby="values-heading" data-sp-i="2" id="values">
+<div class="container">
+<div class="section-head reveal">
+<h2 id="values-heading">私が信じていること</h2>
+<h3 class="sub-h">Values</h3>
+<p>「いつから始めても、遅くはない」。15歳で言葉の通じない国に放り込まれた私が、自分で確かめたことです。</p>
+</div>
+<div class="values-grid reveal">
+<div class="value-card">
+<span aria-hidden="true" class="value-icon"><svg aria-hidden="true" class="i" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24"><path d="m11 17 2 2a1 1 0 1 0 3-3"></path> <path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"></path> <path d="m21 3 1 11h-2"></path> <path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"></path> <path d="M3 4h8"></path></svg></span>
+<h4>まず、話を聞く</h4>
+<p>決まった型には当てはめません。お話を伺いながら、お客様に合うやり方を探します。</p>
+</div>
+<div class="value-card">
+<span aria-hidden="true" class="value-icon"><svg aria-hidden="true" class="i" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle> <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path> <path d="M2 12h20"></path></svg></span>
+<h4>外から日本を見た9年</h4>
+<p>日本の中だけでは出てこない選択肢を、海外で暮らした経験からお伝えできます。</p>
+</div>
+<div class="value-card">
+<span aria-hidden="true" class="value-icon"><svg aria-hidden="true" class="i" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"></path> <path d="M20 2v4"></path> <path d="M22 4h-4"></path> <circle cx="4" cy="20" r="2"></circle></svg></span>
+<h4>静かな自信が続く</h4>
+<p>大きく変えるより、小さく続けるほうが効きます。言葉と体験の両面からお支えします。</p>
+</div>
+</div>
+</div>
+</section>
+<!-- ════ MY STORY ════ -->
+<section aria-labelledby="story-heading" class="section-invert" data-sp-i="3" id="story">
+<div class="container">
+<div class="section-head reveal">
+<h2 id="story-heading">なぜ、LUMA を始めたのか</h2>
+<h3 class="sub-h">My Story</h3>
+<p class="story-lead">
+        なぜこの仕事なのか。理由は私自身が通ってきたことの中にあります。
+      </p>
+<span class="story-note">この先には、いじめとアレルギー事故の話が出てきます。読み飛ばしていただいても構いません。サービスの内容は、別のページに掲載しております。</span>
+</div>
+<div class="story-chapters reveal">
+<details class="story-ch">
+<summary>
+<span class="ch-num">I</span>
+<span class="ch-title">先生を、信じられなくなった<span class="ch-sub">幼少期</span></span>
+<span aria-hidden="true" class="ch-caret">▾</span>
+</summary>
+<div class="ch-body">
+<p>私は愛知県の小さな町で育ちました。子どもの頃のことで覚えているのは、いじめられていたことと、助けてくれる人がいなかったこと。それくらいです。</p>
+<p>7〜8歳のとき、給食でキウイフルーツを残しました。担任の先生は私の口を開けさせて、無理やり押し込みました。私はその場でアナフィラキシーを起こし、意識を失いました。目が覚めたのは病院のベッドの上です。</p>
+<p>いちばん信じていいはずの大人が、そうしました。それから私は誰のことも信用できなくなりました。サッカーも野球もやめて、人と話すことが怖くなりました。そこからいじめが始まりました。引っ越して中学生になっても、その影は消えませんでした。</p>
+</div>
+</details>
+<details class="story-ch">
+<summary>
+<span class="ch-num">II</span>
+<span class="ch-title">15歳で、住む場所が変わった<span class="ch-sub">転機</span></span>
+<span aria-hidden="true" class="ch-caret">▾</span>
+</summary>
+<div class="ch-body">
+<p>母は20代の頃にオーストラリアへ留学していました。いつか子どもにも海外で暮らしてほしいと考えていたようです。2011年1月、15歳になった私は母に押される形でブリスベンへ移りました。</p>
+<p>そこは思っていたような自由な場所ではありませんでした。言葉がわからない。文化もわからない。毎日が手探りでした。それでも、その手探りが私に学ぶ時間をくれました。</p>
+<p>あちらで身についたことが3つあります。<strong>自分のことを自分の言葉で話すこと</strong>。<strong>間違えるのを怖がらないこと</strong>。<strong>人との関わりをやめないこと</strong>。</p>
+<p>15歳で言葉の通じない国に来た私でも、変わることができました。<em>いつから始めても、遅くはない</em>。それが、私が自分で確かめた答えです。</p>
+</div>
+</details>
+<details class="story-ch">
+<summary>
+<span class="ch-num">III</span>
+<span class="ch-title">環境が変われば、人生は変わる<span class="ch-sub">LUMA の原点</span></span>
+<span aria-hidden="true" class="ch-caret">▾</span>
+</summary>
+<div class="ch-body">
+<p>いる場所を変えて、少し勇気を出して、自分を信じる。それだけで人生は変わります。信頼できる友達がいて、話を聞いてくれる人がそばにいれば、たいていのことは何とかなります。</p>
+<p>これは私自身が経験してきたことです。その実感を形にしたのが LUMA です。<strong>記念撮影・ポートレート、S.League 健康麻雀、海外ゲスト向けガイドツアー、Web・SNS・アプリ制作</strong>を手がけています。お客様がもともと持っている強みはそのままに、変えたいところだけを一緒に見直していきます。</p>
+<p><em>Clarity by Design / Illuminate Your Confidence.</em> ここが、LUMA の出発点です。</p>
+</div>
+</details>
+</div>
+</div>
+</section>
+<!-- ════ CTA BIG ════ -->
+<section data-sp-i="4" style="padding-bottom: 120px;">
+<div class="container">
+<div class="cta-big reveal">
+<h2 style="margin-top:16px;">まずは、お話をお聞かせください。</h2>
+<h3 class="sub-h" style="color: color-mix(in srgb, var(--bg) 70%, transparent);">無料相談</h3>
+<p style="font-size:17px;max-width:560px;margin:12px auto 28px;">どれがご自身に合うか、わからない状態で構いません。30分の無料相談で、これからの進め方を決めてまいります。</p>
+<a class="btn btn-primary" href="./contact"><span class="nb">無料でお見積り・相談を依頼する →</span></a>
+</div>
+</div>
+</section>
+<!-- ════ FOOTER ════ -->
+<footer>
+<div class="container"><a class="sp-pcv" data-sp-pc="" href="/about">PC 版で見る</a>
+<div class="footer-grid">
+<div class="footer-brand">
+<a class="brand" href="./"><span class="brand-mark">L</span><span>LUMA</span></a>
+<p>東京・横浜で、あなたの自信をデザインする。Clarity by Design / Illuminate Your Confidence.</p>
+</div>
+<details class="sp-fcol"><summary>サービス</summary><div class="footer-col">
+
+<ul>
+<li><a href="./services/tour">海外ゲスト向けのパーソナライズドガイドツアー</a></li>
+<li><a href="./services/tailored-tour">オーダーメイドツアー</a></li>
+<li><a href="./services/photo">記念撮影・ポートレート</a></li>
+<li><a href="./s-league/">S.League 麻雀</a></li>
+<li><a href="./services/web">Web・SNS・アプリ制作</a></li>
+</ul>
+</div></details>
+<details class="sp-fcol"><summary>LUMA について</summary><div class="footer-col">
+
+<ul>
+<li><a href="./blog/">撮影ノート</a></li>
+<li><a href="./news/">ニュース</a></li>
+<li><a href="./about">About me</a></li>
+<li><a href="#story">My Story</a></li>
+<li><a href="./#faq">FAQ</a></li>
+</ul>
+</div></details>
+<details class="sp-fcol"><summary>サポート</summary><div class="footer-col">
+
+<ul>
+<li><a href="https://lin.ee/YetEeTz" rel="noopener noreferrer" target="_blank">LINE で相談</a></li>
+<li><a href="./contact">お問い合わせ</a></li>
+<li><a href="./legal">特定商取引法</a></li>
+<li><a href="./legal#privacy">プライバシー</a></li>
+<li><a href="./en/about">English</a></li>
+</ul>
+</div></details>
+</div>
+<div class="footer-sns">
+<span class="footer-sns-h">SNS</span>
+<a href="https://www.instagram.com/luma_frame.jp/" rel="noopener noreferrer" target="_blank">Instagram</a>
+<a href="https://x.com/s_league_Japan" rel="noopener noreferrer" target="_blank">X</a>
+<a href="https://lin.ee/YetEeTz" rel="noopener noreferrer" target="_blank">LINE</a>
+</div>
+<div class="footer-bottom">
+<span>© 2026 LUMA. All rights reserved.</span>
+<span>横浜市 · 神奈川県 · 日英バイリンガル</span>
+</div>
+</div>
+</footer>
+<script>
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+
+
+
+<script>
+document.documentElement.classList.add('js');
+(function(){
+  var b=document.querySelector('.sp-mbtn'),m=document.getElementById('sp-menu');
+  if(b&&m)b.addEventListener('click',function(){var on=m.classList.toggle('on');b.setAttribute('aria-expanded',String(on));});
+  [].forEach.call(document.querySelectorAll('.sp-more'),function(x){
+    x.addEventListener('click',function(){
+      [].forEach.call(x.previousElementSibling.querySelectorAll(':scope > [data-sp-hide]'),function(k){k.removeAttribute('data-sp-hide');});
+      x.remove();});});
+  function openTo(id){var el=id&&document.getElementById(id);for(var d=el&&el.closest('details');d;d=d.parentElement&&d.parentElement.closest('details'))d.open=true;}
+  addEventListener('hashchange',function(){openTo(location.hash.slice(1));});openTo(location.hash.slice(1));
+})();
+</script></body>
+</html>

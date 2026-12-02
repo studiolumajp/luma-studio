@@ -1,0 +1,76 @@
+/* ============================================================
+   sp.css — スマホ版 (/sp) 専用 (2026-12-02)
+   shared.css の後に読み、スマホの見た目に寄せる。色は案9 Gallery White のみ
+   ============================================================ */
+:root { --sp-gutter: 16px; }
+
+/* ヘッダー (PC のナビの代わり) */
+.sp-hd { position: sticky; top: 0; z-index: 50; display: flex; justify-content: space-between; align-items: center;
+  padding: 10px var(--sp-gutter); background: #FFFFFF; border-bottom: 1px solid #C9D3DC; }
+.sp-logo { font-family: var(--font-label); font-weight: 700; font-size: 20px; letter-spacing: .04em; color: #1F2A33; text-decoration: none; }
+.sp-mbtn { background: #FFFFFF; border: 1px solid #C9D3DC; border-radius: 8px; padding: 6px 12px; font: inherit; font-size: 14px; color: #1F2A33; }
+.sp-menu { display: none; border-bottom: 1px solid #C9D3DC; background: #FFFFFF; }
+.sp-menu.on { display: block; }
+.sp-menu ul { list-style: none; margin: 0; padding: 4px var(--sp-gutter) 12px; }
+.sp-menu li a { display: block; padding: 11px 0; border-bottom: 1px solid #EEF2F5; color: #1F2A33; text-decoration: none; font-size: 15px; }
+.sp-menu li a.sp-cta { margin-top: 12px; border: 1px solid #1565C0; border-radius: 10px; background: #1565C0; color: #FFFFFF; text-align: center; font-weight: 700; }
+
+/* 余白を詰める */
+.container, .wrap { padding-left: var(--sp-gutter) !important; padding-right: var(--sp-gutter) !important; }
+section { padding: 40px 0 !important; }
+.hero { min-height: 0 !important; padding: 36px 0 32px !important; }
+.hero h1, .hero .h1 { font-size: clamp(24px, 7vw, 30px) !important; line-height: 1.4 !important; }
+.hero .giant { font-size: clamp(40px, 13vw, 56px) !important; }
+h2 { font-size: clamp(21px, 6vw, 24px) !important; line-height: 1.45 !important; }
+.breadcrumb { padding: 8px var(--sp-gutter) !important; font-size: 12px; }
+
+/* 横並びは1列に */
+.grid, [class*="-grid"]:not(.footer-grid) { grid-template-columns: minmax(0, 1fr) !important; }
+
+/* ボタンは横幅いっぱいで縦に並べる */
+.hero-cta-row, .cta-row, .act, .btn-row { flex-direction: column !important; align-items: stretch !important; gap: 10px !important; }
+.hero-cta-row .btn, .cta-row .btn, .act .btn, .btn-row .btn { width: 100%; justify-content: center; text-align: center; }
+
+/* 畳んだ段落 (検索に残すため HTML には全文を書き、開いて読む) */
+details.sp-fold { border: 1px solid #C9D3DC; border-radius: 12px; margin: 0 var(--sp-gutter); }
+details.sp-fold > summary { list-style: none; display: flex; justify-content: space-between; gap: 12px; padding: 14px 16px;
+  font-weight: 700; color: #1F2A33; cursor: pointer; }
+details.sp-fold > summary::-webkit-details-marker { display: none; }
+details.sp-fold > summary::after { content: '+'; color: #1565C0; }
+details.sp-fold[open] > summary::after { content: '-'; }
+details.sp-fold > section { padding: 0 0 16px !important; }
+.sp-fold-wrap { padding: 6px 0 !important; }
+section + .sp-fold-wrap { padding-top: 20px !important; }
+.sp-fold-wrap:has(+ section), .sp-fold-wrap:has(+ footer) { padding-bottom: 20px !important; }
+
+/* 写真の並びは最初の数枚だけ見せる */
+.js [data-sp-hide] { display: none !important; }
+.sp-more { display: block; width: calc(100% - 2 * var(--sp-gutter)); margin: 16px auto 0; padding: 12px; border: 1px solid #1565C0;
+  border-radius: 10px; background: #FFFFFF; color: #1565C0; font: inherit; font-weight: 700; }
+
+/* フッター */
+footer .footer-grid { display: block !important; }
+footer details.sp-fcol { border-top: 1px solid rgba(255,255,255,0.2); }
+footer details.sp-fcol > summary { list-style: none; padding: 12px 0; font-weight: 700; display: flex; justify-content: space-between; }
+footer details.sp-fcol > summary::-webkit-details-marker { display: none; }
+footer details.sp-fcol > summary::after { content: '+'; }
+footer details.sp-fcol[open] > summary::after { content: '-'; }
+.sp-pcv { display: block; margin: 0 0 20px; padding: 11px; border: 1px solid rgba(255,255,255,0.6); border-radius: 10px;
+  text-align: center; color: #FFFFFF !important; text-decoration: none; }
+.btn { max-width: 100%; white-space: normal; }
+/* HERO に重ねて置く要素は、HERO を詰めた分だけ重なるので下へ離す */
+.hero + .container > .facts, .facts { margin-top: 16px !important; }
+/* パンくずは1行で、はみ出す分は横に送る */
+.breadcrumb ol { flex-wrap: nowrap !important; overflow-x: auto; white-space: nowrap; scrollbar-width: none; }
+.breadcrumb li { flex: 0 0 auto; }
+/* 畳んだ段落の見出し (summary の中の h2/h3) */
+details.sp-fold > summary h2, details.sp-fold > summary h3 { margin: 0 !important; font-size: 17px !important; line-height: 1.5 !important; color: #1F2A33 !important; }
+details.sp-fold > summary::after { flex: 0 0 auto; font-size: 20px; line-height: 1.2; }
+.pricing-plans + details.sp-fold, .pgroup + details.sp-fold, details.sp-fold + details.sp-fold { margin-top: 10px; }
+.pgroup ~ details.sp-fold, details.sp-fold > .pgroup { margin-left: 0; margin-right: 0; }
+details.sp-fold > .pgroup { padding: 0 12px 12px; }
+/* 16のエリア: 2列の小さなカード */
+.area-cards { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 10px !important; }
+.area-card picture img, .area-card img { aspect-ratio: 4 / 3; object-fit: cover; height: auto !important; }
+.area-card { font-size: 13px; }
+.container details.sp-fold { margin-left: 0; margin-right: 0; }

@@ -1,0 +1,49 @@
+/* ============================================================
+   sp-top.css — スマホ版トップ (/sp/、/sp/en/) 案2 サービスをタブで切り替え (2026-12-02)
+   shared.css と sp.css の後に読む。色は案9 Gallery White のみ
+   ============================================================ */
+.sptop .intro { padding: 20px 16px 12px; }
+.sptop .intro h1 { font-size: 20px !important; line-height: 1.55 !important; margin: 0; font-weight: 700; color: #1F2A33; }
+
+.sptop .tabs { position: sticky; top: 59px; z-index: 40; display: flex; background: #FFFFFF; border-bottom: 1px solid #C9D3DC; }
+.sptop .tabs button { flex: 1; background: none; border: 0; border-bottom: 3px solid transparent; padding: 12px 2px 9px;
+  font: inherit; font-size: 14px; font-weight: 700; color: #56626D; cursor: pointer; }
+.sptop .tabs button[aria-selected="true"] { color: #1565C0; border-bottom-color: #1565C0; }
+
+.sptop .panel { padding: 0 0 28px !important; }
+.js .sptop .panel { display: none; }
+.js .sptop .panel.on { display: block; }
+.sptop .panel picture img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; display: block; }
+.sptop .panel h2 { font-size: 24px !important; line-height: 1.35 !important; margin: 18px 16px 4px; }
+.sptop .panel .sub { font-size: 18px; line-height: 1.4; margin: 0 16px 10px; color: #1565C0; font-weight: 700; }
+.sptop .panel .desc, .sptop .panel .pl { margin: 0 16px 10px; color: #56626D; font-size: 15px; }
+.sptop .rows { display: grid; grid-template-columns: auto 1fr; gap: 6px 14px; margin: 6px 16px 14px; padding: 12px 14px;
+  background: #F6F8FA; border-radius: 10px; font-size: 14px; }
+.sptop .rows dt { color: #56626D; }
+.sptop .rows dd { margin: 0; font-weight: 700; }
+.sptop .ev { margin: 6px 16px 14px; padding: 14px; border: 1px solid #C9D3DC; border-radius: 12px; }
+.sptop .ev p { margin: 0 0 6px; font-size: 14px; }
+.sptop .ev .ev-k { color: #1565C0; font-weight: 700; }
+.sptop .ev .ev-t { font-size: 18px; font-weight: 700; }
+.sptop .ev .btn { margin-top: 8px; width: 100%; justify-content: center; }
+.sptop .act { display: flex; margin: 4px 16px 0; }
+
+.sptop .sec { padding: 28px 16px !important; border-top: 1px solid #C9D3DC; }
+.sptop .sec h2 { font-size: 22px !important; margin: 0 0 14px; line-height: 1.4 !important; }
+.sptop .pr { border: 1px solid #C9D3DC; border-radius: 10px; margin-bottom: 8px; overflow: hidden; }
+.sptop .pr summary { padding: 12px 14px; font-weight: 700; list-style: none; display: flex; justify-content: space-between; cursor: pointer; }
+.sptop .pr summary::-webkit-details-marker { display: none; }
+.sptop .pr summary::after { content: '+'; color: #1565C0; }
+.sptop .pr[open] summary::after { content: '-'; }
+.sptop .pt-grid { list-style: none; margin: 0; padding: 0 14px 8px; }
+.sptop .pt { display: grid; grid-template-columns: 1fr auto; gap: 0 10px; padding: 9px 0; border-top: 1px solid #EEF2F5; font-size: 14px; }
+.sptop .pt-v { font-weight: 700; text-align: right; }
+.sptop .pt .small { grid-column: 1 / -1; color: #56626D; font-size: 13px; }
+.sptop .note { color: #56626D; font-size: 13px; margin: 8px 0 0; }
+.sptop .news { list-style: none; margin: 0; padding: 0; }
+.sptop .news li { display: grid; grid-template-columns: auto 1fr; gap: 0 10px; padding: 10px 0; border-top: 1px solid #EEF2F5; font-size: 14px; }
+.sptop .news li span { color: #56626D; font-size: 13px; }
+.sptop .news li a { grid-column: 1 / -1; }
+.sptop .cta { background: #F6F8FA; }
+.sptop .cta p { margin: 0 0 14px; color: #56626D; }
+.sptop .cta .act { margin: 0; }
