@@ -47,3 +47,7 @@
 .sptop .cta { background: #F6F8FA; }
 .sptop .cta p { margin: 0 0 14px; color: #56626D; }
 .sptop .cta .act { margin: 0; }
+
+/* ヘッダーのロゴ: PC 版と同じ「L」のマーク (shared.css の .brand-mark) を LUMA の左に置く (2026-12-02 Sho 指示) */
+.sp-hd .sp-logo { display: inline-flex; align-items: center; gap: 10px; }
+.sp-hd .sp-logo .brand-mark { flex: 0 0 auto; }
