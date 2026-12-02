@@ -51,3 +51,9 @@
 /* ヘッダーのロゴ: PC 版と同じ「L」のマーク (shared.css の .brand-mark) を LUMA の左に置く (2026-12-02 Sho 指示) */
 .sp-hd .sp-logo { display: inline-flex; align-items: center; gap: 10px; }
 .sp-hd .sp-logo .brand-mark { flex: 0 0 auto; }
+
+/* 無料相談の帯: PC 版トップの HERO 直下と同じ文言で、タブの上に置く (2026-12-03 Sho 指示) */
+.sptop .hx-cta { padding: 16px !important; background: #F6F8FA; border-bottom: 1px solid #C9D3DC; }
+.sptop .hx-cta-t { margin: 0 0 12px; font-size: 15px; font-weight: 700; color: #1F2A33; }
+.sptop .hx-cta .act { flex-direction: column; gap: 8px; margin: 0; }
+.sptop .hx-cta .btn { width: 100%; justify-content: center; }
