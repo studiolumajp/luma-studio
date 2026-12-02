@@ -250,6 +250,14 @@
     html { scroll-behavior: auto; }
     .bar, .btn { transition: none; }
   }
+
+  /* 見出しの下のサブタイトル (2026-12-02、旧 eyebrow) */
+  h2:has(+ .sub-h) { margin-bottom: 6px !important; }
+  h1:has(+ .sub-h1) { margin-bottom: 10px !important; }
+  h3.sub-h, h2.sub-h1 { font-weight: 700; color: var(--shu); line-height: 1.4; letter-spacing: 0; }
+  h3.sub-h { font-size: clamp(18px, 1.8vw, 20px); margin: 0 0 16px; }
+  h2.sub-h1 { font-size: clamp(18px, 2vw, 22px); margin: 0 0 20px; }
+  .inv h3.sub-h { color: #F4F5F7; }
 </style>
 <link rel="icon" href="../../favicon.ico" sizes="48x48" />
 <link rel="icon" href="../../icon.svg" type="image/svg+xml" />
@@ -300,8 +308,8 @@
 <section class="alt" aria-labelledby="h-case">
   <div class="wrap">
     <div class="sec-head">
-      <p class="eyebrow">Case 00</p>
       <h2 class="h2" id="h-case">Case 00: how this site was made</h2>
+      <h3 class="sub-h">Case 00</h3>
       <p class="lead">LUMA Craft started in September 2026, so there are no client projects to show yet. Instead, here is the site you're reading, taken apart as the first case study.</p>
     </div>
     <div class="case-grid">
@@ -350,8 +358,8 @@
 <section aria-labelledby="h-works">
   <div class="wrap">
     <div class="sec-head">
-      <p class="eyebrow">Other pages</p>
       <h2 class="h2" id="h-works">Other pages I built on this site</h2>
+      <h3 class="sub-h">Other pages</h3>
       <p class="lead">Tournament sign-up pages, service pages with pricing and their English versions, all built on the same setup.</p>
     </div>
     <div class="gallery">
@@ -367,8 +375,8 @@
 <section class="alt" aria-labelledby="h-plans">
   <div class="wrap">
     <div class="sec-head">
-      <p class="eyebrow">Services and pricing</p>
       <h2 class="h2" id="h-plans">What I make, and what it costs</h2>
+      <h3 class="sub-h">Services and pricing</h3>
       <p class="lead">I take on websites, social media and iOS apps. For all three, I write the English and the Japanese copy myself. Every price shown is the total you pay. I'm not registered as a qualified invoice issuer under Japan's invoice system.</p>
     </div>
     <div class="plans">
@@ -418,8 +426,8 @@
 <section aria-labelledby="h-flow">
   <div class="wrap">
     <div class="sec-head">
-      <p class="eyebrow">How it works</p>
       <h2 class="h2" id="h-flow">How it works, and when you pay</h2>
+      <h3 class="sub-h">How it works</h3>
     </div>
     <ol class="steps">
       <li><span class="mono">STEP 01</span><h3>Free consultation</h3><p>Tell me what you want to build, who it's for and when you'd like it live.</p></li>
@@ -441,8 +449,8 @@
 <section class="alt" aria-labelledby="h-maker">
   <div class="wrap maker">
     <div>
-      <p class="eyebrow">Who makes it</p>
       <h2 class="h2" id="h-maker">Who makes it</h2>
+      <h3 class="sub-h">Who makes it</h3>
       <p class="lead">I lived in Brisbane, Australia, from January 2011 to March 2020. I'm now based in Yokohama, and I write both the Japanese and the English copy myself.</p>
       <p class="lead">At LUMA, I also run English-language tours of Tokyo.</p>
       <ul class="facts">
@@ -458,8 +466,8 @@
 <section aria-labelledby="h-faq">
   <div class="wrap">
     <div class="sec-head">
-      <p class="eyebrow">FAQ</p>
       <h2 class="h2" id="h-faq">Frequently asked questions</h2>
+      <h3 class="sub-h">FAQ</h3>
     </div>
     <div class="faq">
       <details open><summary><span class="q">Q1</span><span>Can I update the site myself after launch?</span></summary><p class="a">Yes. I'll set up an editing screen so you can change the text and photos yourself. Corporate sites also come with an update manual. If you'd rather hand updates over, care plans start at ¥22,000 a month, and you can pay monthly or yearly.</p></details>
@@ -477,8 +485,8 @@
 <!-- 9 締めの相談 -->
 <section class="inv final" aria-labelledby="h-final">
   <div class="wrap">
-    <p class="eyebrow">Free consultation</p>
     <h2 class="h2" id="h-final">Tell me what you want to build.</h2>
+    <h3 class="sub-h">Free consultation</h3>
     <p class="lead">The first consultation is free. Send me what you want to make, who it's for and when you'd like it live, through the contact form or LINE.</p>
     <div class="cta-row" id="cta-bottom">
       <a href="../contact" class="btn btn-primary">Request a free quote →</a>

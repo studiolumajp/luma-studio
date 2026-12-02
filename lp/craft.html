@@ -250,6 +250,14 @@
     html { scroll-behavior: auto; }
     .bar, .btn { transition: none; }
   }
+
+  /* 見出しの下のサブタイトル (2026-12-02、旧 eyebrow) */
+  h2:has(+ .sub-h) { margin-bottom: 6px !important; }
+  h1:has(+ .sub-h1) { margin-bottom: 10px !important; }
+  h3.sub-h, h2.sub-h1 { font-weight: 700; color: var(--shu); line-height: 1.4; letter-spacing: 0; }
+  h3.sub-h { font-size: clamp(18px, 1.8vw, 20px); margin: 0 0 16px; }
+  h2.sub-h1 { font-size: clamp(18px, 2vw, 22px); margin: 0 0 20px; }
+  .inv h3.sub-h { color: #F4F5F7; }
 </style>
 <link rel="icon" href="../favicon.ico" sizes="48x48" />
 <link rel="icon" href="../icon.svg" type="image/svg+xml" />
@@ -300,8 +308,8 @@
 <section class="alt" aria-labelledby="h-case">
   <div class="wrap">
     <div class="sec-head">
-      <p class="eyebrow">Case 00</p>
       <h2 class="h2" id="h-case">事例 00 このサイトの作り方</h2>
+      <h3 class="sub-h">Case 00</h3>
       <p class="lead">LUMA Craft は2026年9月に始めたサービスで、受託の事例はまだございません。その代わりに、いまご覧になっているこのサイトを最初の事例として、作り方をそのまま掲載しております。</p>
     </div>
     <div class="case-grid">
@@ -351,8 +359,8 @@
 <section aria-labelledby="h-works">
   <div class="wrap">
     <div class="sec-head">
-      <p class="eyebrow">Other pages</p>
       <h2 class="h2" id="h-works">このサイトの中で作ったページ</h2>
+      <h3 class="sub-h">Other pages</h3>
       <p class="lead">大会の申込ページやサービスの料金ページ、英語版のページを、同じ仕組みの上で制作しております。</p>
     </div>
     <div class="gallery">
@@ -368,8 +376,8 @@
 <section class="alt" aria-labelledby="h-plans">
   <div class="wrap">
     <div class="sec-head">
-      <p class="eyebrow">Services and pricing</p>
       <h2 class="h2" id="h-plans">頼めることと料金</h2>
+      <h3 class="sub-h">Services and pricing</h3>
       <p class="lead">Web サイト、SNS、iOS アプリの3つを承っております。いずれも、日本語と英語の文章は私自身が書きます。表示の金額がお支払いの総額です。インボイス制度の適格請求書発行事業者には登録しておりません。</p>
     </div>
     <div class="plans">
@@ -419,8 +427,8 @@
 <section aria-labelledby="h-flow">
   <div class="wrap">
     <div class="sec-head">
-      <p class="eyebrow">How it works</p>
       <h2 class="h2" id="h-flow">進め方と支払いの時期</h2>
+      <h3 class="sub-h">How it works</h3>
     </div>
     <ol class="steps">
       <li><span class="mono">STEP 01</span><h3>無料相談</h3><p>作りたいもの、読んでほしい相手、公開したい時期をお伺いします。</p></li>
@@ -442,8 +450,8 @@
 <section class="alt" aria-labelledby="h-maker">
   <div class="wrap maker">
     <div>
-      <p class="eyebrow">Who makes it</p>
       <h2 class="h2" id="h-maker">作っている人</h2>
+      <h3 class="sub-h">Who makes it</h3>
       <p class="lead">2011年1月から2020年3月まで、オーストラリアのブリスベンで暮らしておりました。現在は横浜を拠点に、日本語と英語の文章をどちらも自分で書いております。</p>
       <p class="lead">海外からお越しになる方の観光案内も、LUMA で手がけております。</p>
       <ul class="facts">
@@ -459,8 +467,8 @@
 <section aria-labelledby="h-faq">
   <div class="wrap">
     <div class="sec-head">
-      <p class="eyebrow">FAQ</p>
       <h2 class="h2" id="h-faq">よくある質問</h2>
+      <h3 class="sub-h">FAQ</h3>
     </div>
     <div class="faq">
       <details open><summary><span class="q">Q1</span><span>公開したあと、自分で更新できますか。</span></summary><p class="a">可能です。文章と写真をご自身で直せる更新画面をご用意いたします。コーポレートサイトには更新の手順書もお付けいたします。更新をお任せいただく場合の保守プランは月額と年額からお選びいただけ、料金は月22,000円からとなります。</p></details>
@@ -478,8 +486,8 @@
 <!-- 9 締めの相談 -->
 <section class="inv final" aria-labelledby="h-final">
   <div class="wrap">
-    <p class="eyebrow">Free consultation</p>
     <h2 class="h2" id="h-final">作りたいものを、お聞かせください。</h2>
+    <h3 class="sub-h">Free consultation</h3>
     <p class="lead">初回のご相談は無料です。問い合わせフォームか LINE で、作りたいもの、読んでほしい相手、公開したい時期をお送りください。</p>
     <div class="cta-row" id="cta-bottom">
       <a href="../contact" class="btn btn-primary">お見積りを相談する →</a>
