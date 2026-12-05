@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="ja" id="html-root">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="theme-color" content="#141D24" />
+<meta name="color-scheme" content="dark only" />
+
+<title>東京の健康麻雀大会 S.League | ノーレートでも勝ち負けのある本気の麻雀</title>
+<meta name="description" content="2022年7月から東京で開催している、賭けない・飲まない・吸わない健康麻雀の大会です。これまで25回、延べ379名にご参加いただきました。次回の S.League 26 は12月12日 (土)、浅草橋で開催いたします。" />
+<meta name="author" content="LUMA" />
+<meta name="robots" content="noindex, follow" />
+<link rel="canonical" href="https://studio-lumadesign.com/lp/s-league" />
+
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://studio-lumadesign.com/lp/s-league" />
+<meta property="og:title" content="東京の健康麻雀大会 S.League | ノーレートでも勝ち負けのある本気の麻雀" />
+<meta property="og:description" content="2022年7月から東京で開催している健康麻雀の大会です。これまで25回、延べ379名にご参加いただきました。次回の S.League 26 は12月12日 (土)、浅草橋で開催いたします。" />
+<meta property="og:image" content="https://studio-lumadesign.com/og-image.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="ノーレートでも勝ち負けのある本気の麻雀。" />
+<meta property="og:locale" content="ja_JP" />
+<meta property="og:site_name" content="LUMA" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:site" content="@s_league_Japan" />
+<meta name="twitter:title" content="東京の健康麻雀大会 S.League | ノーレートでも勝ち負けのある本気の麻雀" />
+<meta name="twitter:description" content="25回・延べ379名の健康麻雀の大会です。次回の S.League 26 は12月12日 (土)、浅草橋で開催いたします。" />
+<meta name="twitter:image" content="https://studio-lumadesign.com/og-image.jpg" />
+
+<!-- Urbanist / Noto Sans JP はいずれも SIL Open Font License 1.1 (セルフホスト) -->
+<link rel="preload" href="/fonts/urbanist-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../fonts/noto-sans-jp.css?v=gdpr1" />
+<link rel="preload" as="image" fetchpriority="high" href="../images/sleague/SL24/sl24-hero-2704-poster.jpg" />
+
+<script src="../consent.js?v=gdpr1"></script>
+
+<style>
+  /* S.League LP (2026-12-05 A+ 中継スコアボード案に変更。design-lab/lp-sleague-2026-12-05/a-plus.html が元)。
+     Sho の指示で LUMA の配色ガイドラインから外し、濃いインクの地に蛍光ライム1色。shared.css は読み込まない */
+  @font-face { font-family: 'Urbanist LUMA'; src: url('../fonts/urbanist-500.woff2') format('woff2'); font-weight: 500; font-display: swap; size-adjust: 104%; }
+  @font-face { font-family: 'Urbanist LUMA'; src: url('../fonts/urbanist-700.woff2') format('woff2'); font-weight: 700; font-display: swap; size-adjust: 104%; }
+  @font-face { font-family: 'Urbanist LUMA'; src: url('../fonts/urbanist-800.woff2') format('woff2'); font-weight: 800; font-display: swap; size-adjust: 104%; }
+
+  :root { --bg: #141D24; --panel: #1F2A33; --line: #33424E; --text: #E9EEF2; --muted: #9AA8B4; --hot: #D4FF3A; --on-hot: #141D24; --hl: rgba(212,255,58,.35); --font: 'Urbanist LUMA', 'Noto Sans JP', -apple-system, system-ui, sans-serif; }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--font); font-size: 16px; line-height: 1.8; -webkit-font-smoothing: antialiased; overflow-wrap: anywhere; }
+  img, video { max-width: 100%; display: block; }
+  h1, h2, h3, p { margin: 0; }
+  h1, h2, h3 { text-wrap: balance; word-break: auto-phrase; }
+  ul, ol, dl, dd { margin: 0; padding: 0; list-style: none; }
+  a { color: inherit; }
+  .wrap { width: 100%; max-width: 1160px; margin: 0 auto; padding: 0 28px; }
+  .skip { position: absolute; left: 12px; top: -60px; z-index: 50; padding: 8px 14px; background: var(--hot); color: var(--on-hot); font-weight: 700; }
+  .skip:focus { top: 12px; }
+  :focus-visible { outline: 2px solid var(--hot); outline-offset: 3px; }
+
+  /* 締切後の切り替え */
+  html:not(.is-closed) .when-closed { display: none !important; }
+  html.is-closed .when-open { display: none !important; }
+  html.is-closed .when-closed { display: block; }
+  html.is-closed .btn.when-closed, html.is-closed a.when-closed, html.is-closed span.when-closed { display: inline-flex; }
+
+  .num { font-family: 'Urbanist LUMA', sans-serif; font-weight: 800; font-variant-numeric: tabular-nums; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 54px; padding: 12px 28px; background: var(--hot); color: var(--on-hot); font-weight: 800; text-decoration: none; clip-path: polygon(12px 0, 100% 0, calc(100% - 12px) 100%, 0 100%); }
+  .btn:hover { filter: brightness(1.08); }
+  .btn-ghost { background: transparent; color: var(--hot); clip-path: none; border: 1px solid var(--hot); }
+
+  header { position: sticky; top: 0; z-index: 20; background: rgba(20,29,36,.92); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+  header .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 60px; }
+  .logo { font-weight: 800; font-size: 20px; letter-spacing: .02em; text-decoration: none; }
+  .logo i { font-style: normal; color: var(--hot); }
+  header .btn { min-height: 40px; padding: 6px 20px; font-size: 14px; }
+  .progress { position: absolute; left: 0; bottom: -1px; height: 3px; width: 100%; background: var(--hot); transform-origin: 0 50%; transform: scaleX(0); }
+  .live { display: inline-flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 800; letter-spacing: .14em; color: var(--hot); }
+  .live::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--hot); box-shadow: 0 0 0 4px rgba(212,255,58,.2); }
+  html.is-closed .live.when-closed { color: var(--muted); }
+  html.is-closed .live.when-closed::before { background: var(--muted); box-shadow: none; }
+
+  /* ファーストビュー */
+  .fv { position: relative; overflow: hidden; min-height: 640px; display: flex; align-items: flex-end; }
+  .fv-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .fv-video { opacity: 0; transition: opacity .6s ease; }
+  .fv-video.is-ready { opacity: 1; }
+  .fv::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(20,29,36,.97) 8%, rgba(20,29,36,.55) 55%, rgba(20,29,36,.35) 100%); }
+  .fv .wrap { position: relative; z-index: 1; padding-bottom: 56px; display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 40px; align-items: end; }
+  .fv h1 { margin-top: 16px; font-size: clamp(34px, 5.4vw, 64px); line-height: 1.22; font-weight: 700; }
+  .fv h1 em { font-style: normal; color: var(--hot); }
+  .fv p.lead { margin-top: 18px; color: #FFFFFF; font-size: 19px; line-height: 1.8; max-width: 620px; }
+  .fv-cta { margin-top: 28px; }
+  .micro { margin-top: 10px; font-size: 13px; color: var(--muted); }
+  .board { background: rgba(31,42,51,.92); border: 1px solid var(--line); }
+  .board-head { display: flex; justify-content: space-between; padding: 10px 16px; border-bottom: 1px solid var(--line); font-size: 14px; font-weight: 800; letter-spacing: .12em; color: var(--muted); }
+  .board-row { display: grid; grid-template-columns: 1fr auto; align-items: baseline; padding: 12px 16px; border-bottom: 1px solid var(--line); }
+  .board-row:last-child { border-bottom: 0; }
+  .board-row span { font-size: 13px; color: var(--muted); }
+  .board-row b { font-size: 22px; }
+  .board-row b small { font-size: 13px; margin-left: 4px; color: var(--muted); }
+  .count b { color: var(--hot); font-size: 34px; }
+  html.is-closed .board-row.count.when-closed { display: grid; }
+
+  .ticker { background: var(--hot); color: var(--on-hot); font-weight: 800; font-size: 19px; padding: 16px 0; }
+  .ticker-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 24px; }
+  .ticker-row span + span::before { content: "/"; margin-right: 24px; opacity: .45; }
+
+  /* 区画 */
+  section { padding: 96px 0; border-bottom: 1px solid var(--line); }
+  .label { font-size: 16px; font-weight: 800; letter-spacing: .16em; color: var(--hot); }
+  h2 { margin-top: 10px; font-size: clamp(26px, 3.4vw, 40px); line-height: 1.3; }
+  .sec-lead { margin-top: 10px; color: var(--muted); }
+
+  .snap { margin-top: 32px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+  .snap li { border: 1px solid var(--line); background: var(--panel); padding: 22px; }
+  .snap li i { font-style: normal; font-size: 16px; color: var(--hot); font-weight: 800; letter-spacing: .1em; }
+  .snap li p { margin-top: 8px; font-weight: 700; }
+  .uline { position: relative; text-decoration: none; font-weight: 700; color: var(--text); }
+  .uline::after { content: ""; position: absolute; left: 0; bottom: -3px; width: 100%; height: 2px; background: var(--hot); transform: scaleX(0); transform-origin: 0 50%; transition: transform .3s ease; }
+  .uline:hover::after, .uline:focus-visible::after { transform: scaleX(1); }
+  .snap-hint { margin-top: 20px; font-size: 14px; color: var(--muted); }
+
+  .stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 40px; border: 1px solid var(--line); }
+  .stats div { padding: 24px; border-right: 1px solid var(--line); }
+  .stats div:last-child { border-right: 0; }
+  .stats b { display: block; font-size: clamp(40px, 5vw, 64px); line-height: 1; }
+  .stats span { display: block; margin-top: 10px; font-size: 13px; color: var(--muted); }
+  .stats-note { margin-top: 12px; font-size: 13px; color: var(--muted); }
+
+  /* 次回大会 */
+  .next-card { margin-top: 40px; border: 1px solid var(--line); background: var(--panel); }
+  .next-top { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px; padding: 22px 28px; border-bottom: 1px solid var(--line); }
+  .status { padding: 4px 12px; background: var(--hot); color: var(--on-hot); font-size: 13px; font-weight: 800; }
+  .next-top h3 { font-size: 20px; }
+  .facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .facts div { padding: 18px 28px; border-bottom: 1px solid var(--line); }
+  .facts div:nth-child(odd) { border-right: 1px solid var(--line); }
+  .facts dt { font-size: 13px; color: var(--muted); }
+  .facts dd { margin-top: 4px; font-weight: 700; }
+  .facts small { display: block; font-size: 13px; font-weight: 500; color: var(--muted); }
+  .next-foot { padding: 22px 28px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; }
+  .next-note { flex-basis: 100%; font-size: 14px; color: var(--muted); }
+  .next-foot .micro { margin-top: 0; }
+  .closed-msg { padding: 28px; }
+  .closed-msg .btn { margin-top: 18px; }
+
+  /* 特徴 */
+  .rounds { margin-top: 40px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px; background: var(--line); border: 1px solid var(--line); }
+  .round { background: var(--panel); padding: 32px 28px; }
+  .round .num { font-size: 16px; letter-spacing: .16em; color: var(--hot); }
+  .round h3 { margin-top: 10px; font-size: 21px; }
+  .round p { margin-top: 10px; color: var(--muted); font-size: 15px; }
+
+  /* 当日の流れ */
+  .count-wrap { margin-top: 40px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: 40px; }
+  html.is-closed .count-wrap { grid-template-columns: minmax(0, 1fr); }
+  .count-box { position: sticky; top: 84px; align-self: start; border: 1px solid var(--hot); padding: 24px; background: var(--panel); }
+  .count-box .lbl { font-size: 15px; letter-spacing: .12em; font-weight: 800; color: var(--hot); }
+  .count-box .digits { margin-top: 10px; display: flex; gap: 22px; }
+  .count-box .digits div { text-align: center; }
+  .count-box .digits b { display: block; font-size: 52px; line-height: 1; }
+  .count-box .digits span { font-size: 12px; color: var(--muted); }
+  .count-box .cap { margin-top: 10px; font-size: 14px; color: var(--muted); }
+  .count-box .btn { margin-top: 18px; }
+  .tl li { display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 16px; padding: 18px 0; border-bottom: 1px solid var(--line); opacity: .35; transition: opacity .4s ease; }
+  .tl li.on { opacity: 1; }
+  .tl time { font-size: 18px; color: var(--hot); }
+  .tl p { margin-top: 2px; font-size: 14.5px; color: var(--muted); }
+
+  /* 参加までの流れ */
+  .steps { margin-top: 40px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2px; background: var(--line); border: 1px solid var(--line); }
+  .steps li { background: var(--panel); padding: 28px 24px; }
+  .step-no { font-size: 16px; letter-spacing: .16em; color: var(--hot); }
+  .steps h3 { margin-top: 10px; font-size: 19px; }
+  .steps p { margin-top: 8px; color: var(--muted); font-size: 15px; }
+  .steps p.fine { font-size: 13px; }
+
+  /* ギャラリー */
+  .marquee { overflow: hidden; white-space: nowrap; }
+  .marquee-track { display: inline-flex; animation: mq 40s linear infinite; }
+  @keyframes mq { to { transform: translateX(-50%); } }
+  .mq-photos { margin-top: 36px; }
+  .mq-photos .marquee-track { gap: 12px; padding-right: 12px; }
+  .mq-photos figure { margin: 0; width: 390px; aspect-ratio: 16 / 10; overflow: hidden; }
+  .mq-photos img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; }
+  .mq-photos figure:hover img { transform: scale(1.08); }
+  .mq-photos:hover .marquee-track { animation-play-state: paused; }
+  .mark-text { margin-top: 36px; max-width: 900px; font-size: clamp(20px, 2.6vw, 28px); font-weight: 700; line-height: 1.75; }
+  .mark { background-image: linear-gradient(var(--hl), var(--hl)); background-repeat: no-repeat; background-size: 0% 40%; background-position: 0 88%; transition: background-size .8s ease; }
+  .mark-on .mark { background-size: 100% 40%; }
+
+  /* よくある質問 */
+  .faq { margin-top: 40px; border-top: 1px solid var(--line); }
+  .faq details { border-bottom: 1px solid var(--line); }
+  .faq summary { display: grid; grid-template-columns: 32px minmax(0, 1fr) 20px; gap: 12px; align-items: center; padding: 20px 0; cursor: pointer; list-style: none; font-weight: 700; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq .q { color: var(--hot); font-weight: 800; font-size: 18px; }
+  .faq .icon { position: relative; width: 20px; height: 20px; }
+  .faq .icon::before, .faq .icon::after { content: ""; position: absolute; left: 3px; right: 3px; top: 9px; height: 2px; background: var(--hot); }
+  .faq .icon::after { transform: rotate(90deg); transition: transform .25s ease; }
+  .faq details[open] .icon::after { transform: rotate(0deg); }
+  .faq .a { padding: 0 0 22px 44px; color: var(--muted); }
+
+  /* 最後の CTA */
+  .final { text-align: center; border-bottom: 0; background: radial-gradient(circle at 50% 120%, rgba(212,255,58,.18), transparent 55%); }
+  .final .big { font-size: clamp(80px, 14vw, 180px); line-height: 1; color: var(--hot); }
+  .final p { margin-top: 14px; color: var(--muted); }
+  .final p.big-cap { margin-top: 0; color: var(--text); font-size: 20px; font-weight: 700; }
+  .final .btn { margin-top: 30px; }
+  .final-links { margin-top: 28px; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 28px; font-size: 14px; }
+  .final-links a { color: var(--text); }
+
+  footer { padding: 32px 0 40px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+  footer nav { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+  footer a { color: var(--muted); }
+  footer p { margin-top: 14px; }
+
+  /* スマホの追従 CTA */
+  .bar { display: none; }
+
+  @media (max-width: 767px) {
+    .wrap { padding: 0 18px; }
+    header .btn { display: none; }
+    .fv { min-height: 0; }
+    .fv .wrap { grid-template-columns: minmax(0, 1fr); padding-top: 120px; }
+    section { padding: 64px 0; }
+    .ticker-row { justify-content: flex-start; gap: 4px 20px; font-size: 16px; }
+    .ticker-row span + span::before { content: none; }
+    .snap { grid-template-columns: minmax(0, 1fr); }
+    .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .stats div:nth-child(2) { border-right: 0; }
+    .stats div:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+    .facts { grid-template-columns: minmax(0, 1fr); }
+    .facts div:nth-child(odd) { border-right: 0; }
+    .next-top, .facts div, .next-foot, .closed-msg { padding-left: 20px; padding-right: 20px; }
+    .rounds, .steps { grid-template-columns: minmax(0, 1fr); }
+    .count-wrap { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+    .count-box { position: static; }
+    .count-box .digits b { font-size: 40px; }
+    .mq-photos figure { width: 286px; }
+    .faq summary { grid-template-columns: 24px minmax(0, 1fr) 20px; gap: 8px; }
+    .faq .a { padding-left: 32px; }
+    .bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 18px calc(10px + env(safe-area-inset-bottom)); background: rgba(20,29,36,.96); border-top: 1px solid var(--line); transition: transform .3s ease; }
+    .bar.is-off { transform: translateY(110%); }
+    .bar-info { font-size: 13px; font-weight: 700; line-height: 1.5; }
+    .bar .btn { min-height: 48px; padding: 8px 22px; font-size: 15px; }
+    html.is-closed .bar { display: none; }
+    footer { padding-bottom: 100px; }
+  }
+  @media (min-width: 768px) and (max-width: 960px) {
+    .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .marquee-track { animation: none; }
+    .tl li, .mark, .mq-photos img, .uline::after, .bar, .faq .icon::after, .fv-video { transition: none; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">本文へスキップ</a>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="S.League (ページの先頭へ)">S<i>.</i>League</a>
+    <a class="btn when-open" href="../s-league/26#apply">エントリー</a>
+    <a class="btn btn-ghost when-closed" href="https://x.com/s_league_Japan" target="_blank" rel="noopener">公式 X はこちら</a>
+  </div>
+  <span class="progress" id="progress" aria-hidden="true"></span>
+</header>
+
+<main id="main">
+
+  <!-- ファーストビュー -->
+  <div class="fv" id="top">
+    <img class="fv-bg" src="../images/sleague/SL24/sl24-hero-2704-poster.jpg" alt="" width="1280" height="720" fetchpriority="high" />
+    <!-- SL24 当日のクリップを繋いだ背景動画。768px 以上で、動きを減らす設定がないときだけ読み込む -->
+    <video class="fv-bg fv-video" data-src-webm="../images/sleague/SL24/sl24-hero-2704.webm" data-src-mp4="../images/sleague/SL24/sl24-hero-2704.mp4" muted loop playsinline preload="none" poster="../images/sleague/SL24/sl24-hero-2704-poster.jpg" aria-hidden="true"></video>
+    <div class="wrap">
+      <div>
+        <!-- 次回大会: 回の番号を差し替え -->
+        <span class="live when-open">ENTRY OPEN / S.LEAGUE 26</span>
+        <span class="live when-closed">ENTRY CLOSED / S.LEAGUE 26</span>
+        <h1>ノーレートでも<br />勝ち負けのある<br /><em>本気の麻雀。</em></h1>
+        <p class="lead">「賭けない・飲まない・吸わない」健康麻雀を、1日かけて東南戦で何戦も打ちます。初中級以上の方からプロ雀士まで、同じ卓で順位を競います。</p>
+        <div class="fv-cta" id="fv-cta">
+          <a class="btn when-open" href="../s-league/26#apply">12/12 大会にエントリー</a>
+          <p class="micro when-open">お申込みは3分ほどで完了します</p>
+          <a class="btn when-closed" href="#next">次回大会のご案内</a>
+        </div>
+      </div>
+      <!-- 次回大会: ここの日時・会場・参加費を差し替え -->
+      <div class="board" aria-label="次回大会">
+        <div class="board-head"><span>NEXT MATCH</span><span>S.LEAGUE 26</span></div>
+        <div class="board-row"><span>開催日</span><b class="num">12.12<small>SAT</small></b></div>
+        <div class="board-row"><span>時間</span><b class="num">10:00-18:00</b></div>
+        <div class="board-row"><span>会場</span><b style="font-size:17px;">麻雀ひよこ堂 (浅草橋)</b></div>
+        <div class="board-row"><span>参加費</span><b class="num">6,300<small>円</small></b></div>
+        <div class="board-row count when-open"><span>申込締切まで</span><b class="num" id="cd">--<small>日</small></b></div>
+        <div class="board-row count when-closed"><span>お申込み</span><b style="font-size:17px;color:var(--muted);">受付終了</b></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 次回大会: 帯の文言を差し替え -->
+  <div class="ticker when-open"><div class="wrap ticker-row"><span>S.LEAGUE 26 参加受付中</span><span>12.12 SAT 浅草橋</span><span>個人戦 全7戦</span><span>定員32名 (8卓)</span><span>締切 12/7 22:00</span></div></div>
+
+  <!-- はじめて参加される方へ -->
+  <section aria-labelledby="h-for">
+    <div class="wrap">
+      <p class="label">FOR FIRST-TIMERS</p>
+      <h2 id="h-for">はじめて参加される方へ</h2>
+      <p class="sec-lead">このようなプレーヤーにおすすめの大会です。</p>
+      <ul class="snap">
+        <li><i>01</i><p>初中級以上が集まる大会で打ちたい</p></li>
+        <li><i>02</i><p>賭けごとをせずに、勝ち負けのある麻雀を打ちたい</p></li>
+        <li><i>03</i><p>1日かけて東南戦を何戦も続けて打ちたい</p></li>
+        <li><i>04</i><p>プロ雀士も参加する卓で実力を試したい</p></li>
+        <li><i>05</i><p>一人でも参加しやすい大会に出たい</p></li>
+        <li><i>06</i><p>自分がプレーした記録が残る大会に参加したい</p></li>
+      </ul>
+      <p class="snap-hint">ご不明な点は <a class="uline" href="#h-faq">よくある質問</a> をご覧ください。</p>
+    </div>
+  </section>
+
+  <!-- 実績 -->
+  <section aria-labelledby="h-record">
+    <div class="wrap">
+      <p class="label">RECORD</p>
+      <h2 id="h-record">2022年7月から、25回の大会を重ねてきました。</h2>
+      <div class="stats">
+        <div><b class="num">25</b><span>開催回数</span></div>
+        <div><b class="num">379</b><span>延べ参加者数</span></div>
+        <div><b class="num">127</b><span>参加選手数 (実人数)</span></div>
+        <div><b class="num">4</b><span>運営年数</span></div>
+      </div>
+      <p class="stats-note">2026年10月の S.League 25 時点</p>
+    </div>
+  </section>
+
+  <!-- ===== 次回大会: ここだけ差し替え (ここから) =====
+       data-deadline (申込締切) を過ぎると、ページ全体が締切後の表示 (.when-closed) に切り替わる -->
+  <section id="next" aria-labelledby="h-next" data-deadline="2026-12-07T22:00:00+09:00">
+    <div class="wrap">
+      <p class="label">NEXT TOURNAMENT</p>
+      <h2 id="h-next">次回大会のご案内</h2>
+      <div class="next-card">
+        <div class="next-top">
+          <span class="status when-open">参加受付中</span>
+          <h3>S.League 26 を12月12日 (土) に浅草橋で開催いたします</h3>
+        </div>
+        <div class="when-open">
+          <dl class="facts">
+            <div><dt>開催日時</dt><dd>2026年12月12日 (土) 10:00〜18:00</dd></div>
+            <div><dt>会場</dt><dd>麻雀ひよこ堂 (浅草橋駅から徒歩1分)<small>〒111-0053 東京都台東区浅草橋1-30-12 玉木ビル3階</small></dd></div>
+            <div><dt>大会形式</dt><dd>個人戦・全7戦 (予選6回戦+順位決定戦1回戦)、50分打ち切り</dd></div>
+            <div><dt>参加費</dt><dd>6,300円 (クレジットカード、Square)<small>銀行振込は6,000円</small></dd></div>
+            <div><dt>定員</dt><dd>32名 (8卓)</dd></div>
+            <div><dt>申込締切</dt><dd>2026年12月7日 (月) 22:00</dd></div>
+          </dl>
+          <div class="next-foot">
+            <p class="next-note">定員に達した時点で、締切を待たずに受付を終了いたします。</p>
+            <a class="btn" href="../s-league/26#apply">詳細とお申込みはこちら</a>
+            <p class="micro">お申込みは3分ほどで完了します</p>
+          </div>
+        </div>
+        <div class="closed-msg when-closed">
+          <p>S.League 26 の参加受付は終了いたしました。最新のお知らせは公式 X (@s_league_Japan) でご覧いただけます。</p>
+          <a class="btn btn-ghost" href="https://x.com/s_league_Japan" target="_blank" rel="noopener">公式 X はこちら</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ===== 次回大会: ここだけ差し替え (ここまで) ===== -->
+
+  <!-- 特徴 -->
+  <section aria-labelledby="h-format">
+    <div class="wrap">
+      <p class="label">FORMAT</p>
+      <h2 id="h-format">楽しく、真剣に打てるよう、大会を整えております。</h2>
+      <div class="rounds">
+        <div class="round"><span class="num">ROUND 01</span><h3>賭けない・飲まない・吸わない</h3><p>ノーレートの健康麻雀です。勝ち負けは点数と順位で決まります。</p></div>
+        <div class="round"><span class="num">ROUND 02</span><h3>1日がかりの本格大会</h3><p>東南戦を1日で全5〜9戦。S.League 26 は予選6回戦と順位決定戦の全7戦です。</p></div>
+        <div class="round"><span class="num">ROUND 03</span><h3>全員に参加賞、6位までの方に入賞景品</h3><p>参加された全員に参加賞をお渡しします。地域の名産品が並ぶ回もございます。</p></div>
+        <div class="round"><span class="num">ROUND 04</span><h3>成績は公式記録に残ります</h3><p>成績は通算成績データベースへ。優勝された方のお名前は公式記録に残り続けます。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 当日の流れ (次回大会: 時刻と締切を差し替え) -->
+  <section aria-labelledby="h-timeline">
+    <div class="wrap">
+      <p class="label">TIMETABLE</p>
+      <h2 id="h-timeline">当日の流れ</h2>
+      <div class="count-wrap">
+        <div class="count-box when-open">
+          <p class="lbl">S.LEAGUE 26 申込締切まで</p>
+          <div class="digits"><div><b class="num" id="cd-d">--</b><span>日</span></div><div><b class="num" id="cd-h">--</b><span>時間</span></div><div><b class="num" id="cd-m">--</b><span>分</span></div></div>
+          <p class="cap">12月7日 (月) 22:00 締切</p>
+          <a class="btn" href="../s-league/26#apply">お申込みはこちら</a>
+        </div>
+        <div>
+          <ol class="tl" id="tl">
+            <li><time class="num">9:50</time><div><b>受付開始</b><p>開会10分前から受付を行います。</p></div></li>
+            <li><time class="num">10:00</time><div><b>開会式・ルール説明</b><p>当日の進め方と独自のルールをご説明いたします。</p></div></li>
+            <li><time class="num">10:10</time><div><b>予選 (1〜3回戦)</b><p>各回戦は50分打ち切りです。</p></div></li>
+            <li><time class="num">13:00</time><div><b>昼食休憩 (45分程度)</b><p>予選3回戦を終えたところで休憩します。</p></div></li>
+            <li><time class="num">13:45</time><div><b>予選 (4〜6回戦)</b><p>午前と同じく、回戦の間に小休憩を挟みます。</p></div></li>
+            <li><time class="num">16:45</time><div><b>順位決定戦 (7回戦目)</b><p>全員参加の最終戦で、優勝が決まります。</p></div></li>
+            <li><time class="num">17:40</time><div><b>表彰式・閉会</b><p>参加賞を全員にお渡しします。</p></div></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 参加までの流れ -->
+  <section aria-labelledby="h-steps">
+    <div class="wrap">
+      <p class="label">HOW TO JOIN</p>
+      <h2 id="h-steps">参加までの流れ</h2>
+      <ol class="steps">
+        <li><span class="step-no num">STEP 01</span><h3>お申込み</h3><p>大会ページのフォームから、3分ほどでお申込みいただけます。お支払い方法もここでお選びください。</p></li>
+        <li><span class="step-no num">STEP 02</span><h3>お支払い</h3><p>クレジットカードは Square の決済ページで、その場でお支払いいただけます。銀行振込の場合は、メールでお送りする振込先へお振り込みください。</p><p class="fine">振込の期限はお申込み日を1日目として5日目までとなります (5日目が申込締切を過ぎる場合は、締切まで)。</p></li>
+        <li><span class="step-no num">STEP 03</span><h3>開催前のご案内</h3><p>当日の詳しい進行につきましては、開催前にご参加の皆様へ個別にご案内いたします。</p></li>
+        <li><span class="step-no num">STEP 04</span><h3>当日の受付</h3><p>S.League 26 は9:50から受付を行います。</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ギャラリー -->
+  <section aria-labelledby="h-gallery">
+    <div class="wrap">
+      <p class="label">GALLERY</p>
+      <h2 id="h-gallery">大会当日の卓の様子</h2>
+      <div class="mq-photos marquee" aria-label="S.League 24 の写真"><div class="marquee-track"><figure><img src="../images/sleague/SL24/sl24-02.jpg" alt="S.League 24 の対局の様子" loading="lazy" decoding="async" /></figure><figure><img src="../images/sleague/SL24/sl24-03.jpg" alt="S.League 24 の対局の様子" loading="lazy" decoding="async" /></figure><figure><img src="../images/sleague/SL24/sl24-05.jpg" alt="S.League 24 の対局の様子" loading="lazy" decoding="async" /></figure><figure><img src="../images/sleague/SL24/sl24-07.jpg" alt="S.League 24 の対局の様子" loading="lazy" decoding="async" /></figure><figure><img src="../images/sleague/SL24/sl24-09.jpg" alt="S.League 24 の対局の様子" loading="lazy" decoding="async" /></figure><figure><img src="../images/sleague/SL24/sl24-11.jpg" alt="S.League 24 の対局の様子" loading="lazy" decoding="async" /></figure><figure aria-hidden="true"><img src="../images/sleague/SL24/sl24-02.jpg" alt="" loading="lazy" decoding="async" /></figure><figure aria-hidden="true"><img src="../images/sleague/SL24/sl24-03.jpg" alt="" loading="lazy" decoding="async" /></figure><figure aria-hidden="true"><img src="../images/sleague/SL24/sl24-05.jpg" alt="" loading="lazy" decoding="async" /></figure><figure aria-hidden="true"><img src="../images/sleague/SL24/sl24-07.jpg" alt="" loading="lazy" decoding="async" /></figure><figure aria-hidden="true"><img src="../images/sleague/SL24/sl24-09.jpg" alt="" loading="lazy" decoding="async" /></figure><figure aria-hidden="true"><img src="../images/sleague/SL24/sl24-11.jpg" alt="" loading="lazy" decoding="async" /></figure></div></div>
+      <p class="mark-text" id="mark">S.League は<span class="mark">賭けない・飲まない・吸わない</span>健康麻雀です。参加された全員に<span class="mark">参加賞</span>をお渡しします。優勝された方のお名前は、<span class="mark">公式記録に残り続けます</span>。</p>
+    </div>
+  </section>
+
+  <!-- よくある質問 -->
+  <section aria-labelledby="h-faq">
+    <div class="wrap">
+      <p class="label">FAQ</p>
+      <h2 id="h-faq">よくある質問</h2>
+      <div class="faq">
+        <details><summary><span class="q">Q</span><span>麻雀を始めたばかりでも参加できますか。</span><span class="icon" aria-hidden="true"></span></summary>
+          <p class="a">初中級以上の方を対象としております。点数計算がある程度できれば参加でき、卓内でのサポートもございます。初めての方に向けては、初心者講習会などの Spinoff を開催する回もございます。</p></details>
+        <details><summary><span class="q">Q</span><span>お金は賭けますか。</span><span class="icon" aria-hidden="true"></span></summary>
+          <p class="a">賭けません。S.League は「賭けない・飲まない・吸わない」を徹底した、ノーレートの健康麻雀です。</p></details>
+        <details><summary><span class="q">Q</span><span>ひとりでも参加できますか。</span><span class="icon" aria-hidden="true"></span></summary>
+          <p class="a">可能です。個人戦はおひとりで参加する、S.League の基本の形式です。年1回程度開催する団体戦 (1チーム2〜3名) も、チームのご希望がなければ、私どもがランダムに決めて当日にお知らせします。</p></details>
+        <details><summary><span class="q">Q</span><span>参加費はいくらですか。</span><span class="icon" aria-hidden="true"></span></summary>
+          <p class="a">開催回によって異なり、各回の大会ページに掲載しております。次回の S.League 26 は6,300円で、銀行振込の場合は6,000円となります。</p></details>
+        <details><summary><span class="q">Q</span><span>当日は何時間くらいかかりますか。</span><span class="icon" aria-hidden="true"></span></summary>
+          <p class="a">所要時間は開催回ごとに変わり、約6〜10時間です。S.League 26 は10:00〜18:00で全7戦を行います。途中参加と途中退出は、場合によっては可能です (参加費は変わりません)。ご希望の方はお申込みの際に、メールでお問い合わせください。</p></details>
+        <details><summary><span class="q">Q</span><span>キャンセル料はかかりますか。</span><span class="icon" aria-hidden="true"></span></summary>
+          <p class="a">開催日が近づくと、参加費の一部または全額がキャンセル料となります。時期ごとの金額は各回の大会ページに掲載しております。代わりの方をご手配いただける場合は、キャンセル料はいただきません。</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 最後の CTA (次回大会: 数字と文言を差し替え) -->
+  <section class="final" id="final" aria-labelledby="h-final">
+    <div class="wrap">
+      <p class="label" id="h-final">FINAL CALL</p>
+      <div class="big num" aria-hidden="true">26</div>
+      <p class="big-cap">第26回大会</p>
+      <p class="when-open">定員32名 (8卓)。申込締切は12月7日 (月) 22:00です。</p>
+      <a class="btn when-open" href="../s-league/26#apply">詳細とお申込みはこちら</a>
+      <p class="when-closed">S.League 26 の参加受付は終了いたしました。最新のお知らせは公式 X (@s_league_Japan) でご覧いただけます。</p>
+      <div class="final-links">
+        <a href="https://x.com/s_league_Japan" target="_blank" rel="noopener">公式 X (@s_league_Japan)</a>
+        <a href="../s-league/">大会の詳細と成績アーカイブ</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav aria-label="規約">
+      <a href="../legal#tokusho">特定商取引法に基づく表記</a>
+      <a href="../legal#cancel">キャンセルポリシー</a>
+      <a href="../legal#privacy">プライバシーポリシー</a>
+      <a href="../">LUMA トップ</a>
+    </nav>
+    <p>&copy; 2026 LUMA. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- スマホの追従 CTA (次回大会: 左の情報を差し替え) -->
+<div class="bar when-open" id="bar" aria-hidden="false">
+  <span class="bar-info">12/12 (土)<br />浅草橋</span>
+  <a class="btn" href="../s-league/26#apply">お申込みはこちら</a>
+</div>
+
+<script>
+  (function () {
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    // 申込締切を過ぎたら、ページ全体を締切後の表示に切り替える
+    var next = document.getElementById('next');
+    var deadline = next && Date.parse(next.getAttribute('data-deadline'));
+    if (deadline && Date.now() >= deadline) document.documentElement.classList.add('is-closed');
+
+    // 締切までの残り時間 (FV は日数、当日の流れの枠は日・時間・分)
+    function tick() {
+      var d = Math.max(0, deadline - Date.now());
+      var cd = document.getElementById('cd');
+      if (cd) cd.firstChild.nodeValue = String(Math.ceil(d / 864e5));
+      document.getElementById('cd-d').textContent = Math.floor(d / 864e5);
+      document.getElementById('cd-h').textContent = Math.floor(d / 36e5) % 24;
+      document.getElementById('cd-m').textContent = Math.floor(d / 6e4) % 60;
+    }
+    if (deadline) { tick(); setInterval(tick, 30000); }
+
+    // FV の背景動画: 768px 以上で、動きを減らす設定がないときだけ読み込んで再生する
+    var v = document.querySelector('video.fv-video');
+    if (v && window.matchMedia('(min-width: 768px)').matches && !reduce) {
+      [['data-src-webm', 'video/webm'], ['data-src-mp4', 'video/mp4']].forEach(function (p) {
+        var s = document.createElement('source'); s.src = v.getAttribute(p[0]); s.type = p[1]; v.appendChild(s);
+      });
+      v.addEventListener('playing', function () { v.classList.add('is-ready'); }, { once: true });
+      v.load(); var r = v.play(); if (r && r.catch) r.catch(function () {});
+    }
+
+    // ヘッダー下端の、読み進めた分だけ伸びる線
+    var prog = document.getElementById('progress');
+    function onScroll() { var h = document.documentElement; var max = h.scrollHeight - h.clientHeight; prog.style.transform = 'scaleX(' + (max > 0 ? h.scrollTop / max : 0) + ')'; }
+    window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+    if (!('IntersectionObserver' in window)) {
+      document.getElementById('mark').classList.add('mark-on');
+      document.querySelectorAll('#tl li').forEach(function (li) { li.classList.add('on'); });
+      return;
+    }
+
+    // 強調の線: 文が見えたら引く
+    var mark = document.getElementById('mark');
+    if (reduce) mark.classList.add('mark-on');
+    else new IntersectionObserver(function (es, o) { if (es[0].isIntersecting) { mark.classList.add('mark-on'); o.disconnect(); } }, { threshold: .5 }).observe(mark);
+
+    // 当日の流れ: 画面の中央にある時刻だけ濃くする
+    var io2 = new IntersectionObserver(function (es) { es.forEach(function (e) { e.target.classList.toggle('on', e.isIntersecting); }); }, { rootMargin: '-35% 0px -35% 0px' });
+    document.querySelectorAll('#tl li').forEach(function (li) { if (reduce) li.classList.add('on'); else io2.observe(li); });
+
+    // 追従 CTA: ファーストビューのボタンか最後の CTA が見えている間は隠す
+    var bar = document.getElementById('bar');
+    var targets = [document.getElementById('fv-cta'), document.getElementById('final')];
+    var visible = new Set();
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) visible.add(e.target); else visible.delete(e.target); });
+      var off = visible.size > 0;
+      bar.classList.toggle('is-off', off);
+      bar.setAttribute('aria-hidden', off ? 'true' : 'false');
+    });
+    targets.forEach(function (t) { if (t) io.observe(t); });
+  })();
+</script>
+</body>
+</html>
