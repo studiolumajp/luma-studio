@@ -5,13 +5,14 @@
 :root { --sp-gutter: 16px; }
 
 /* ヘッダー (PC のナビの代わり) */
-.sp-hd { position: sticky; top: 0; z-index: 50; display: flex; justify-content: space-between; align-items: center;
+.sp-hd { position: sticky; top: 0; z-index: 1002; display: flex; justify-content: space-between; align-items: center;
   padding: 10px var(--sp-gutter); background: #FFFFFF; border-bottom: 1px solid #C9D3DC; }
 .sp-logo { font-family: var(--font-label); font-weight: 700; font-size: 20px; letter-spacing: .04em; color: #1F2A33; text-decoration: none; }
 .sp-mbtn { background: #FFFFFF; border: 1px solid #C9D3DC; border-radius: 8px; padding: 6px 12px; font: inherit; font-size: 14px; color: #1F2A33; }
 /* メニューはヘッダーのすぐ下に固定して出す。ページの下で押しても画面に出るように (2026-12-13 Sho 指示)。
    ヘッダーの高さは約59px。メニューが画面より長いときはメニューの中だけスクロールする */
-.sp-menu { display: none; position: fixed; top: 58px; left: 0; right: 0; z-index: 49;
+/* 開いたメニューは Cookie の帯 (z-index 1000) と LINE のボタン (900) より手前に出す (2026-12-13 Sho 指示)。ヘッダーはさらに手前 */
+.sp-menu { display: none; position: fixed; top: 58px; left: 0; right: 0; z-index: 1001;
   max-height: calc(100vh - 58px); max-height: calc(100dvh - 58px); overflow-y: auto; overscroll-behavior: contain;
   border-bottom: 1px solid #C9D3DC; background: #FFFFFF; box-shadow: 0 8px 16px rgba(31, 42, 51, .12); }
 .sp-menu.on { display: block; }
