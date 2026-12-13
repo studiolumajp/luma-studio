@@ -53,7 +53,8 @@
 .sp-hd .sp-logo .brand-mark { flex: 0 0 auto; }
 
 /* 無料相談の帯: PC 版トップの HERO 直下と同じ文言で、タブの上に置く (2026-12-03 Sho 指示) */
-.sptop .hx-cta { padding: 16px !important; background: #F6F8FA; border-bottom: 1px solid #C9D3DC; }
-.sptop .hx-cta-t { margin: 0 0 12px; font-size: 15px; font-weight: 700; color: #1F2A33; }
-.sptop .hx-cta .act { flex-direction: column; gap: 8px; margin: 0; }
-.sptop .hx-cta .btn { width: 100%; justify-content: center; }
+/* 開いた直後の画面を占めすぎないよう、文字を小さくしてボタンを横並びにする (2026-12-13 Sho 指示) */
+.sptop .hx-cta { padding: 12px 16px !important; background: #F6F8FA; border-bottom: 1px solid #C9D3DC; }
+.sptop .hx-cta-t { margin: 0 0 8px; font-size: 13px; line-height: 1.5; font-weight: 700; color: #1F2A33; }
+.sptop .hx-cta .act { flex-direction: row !important; flex-wrap: nowrap; gap: 8px !important; margin: 0; }
+.sptop .hx-cta .btn { flex: 1 1 0; width: auto; min-width: 0; min-height: 44px; padding: 8px 6px; font-size: 14px; justify-content: center; text-align: center; }

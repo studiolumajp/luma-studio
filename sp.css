@@ -9,7 +9,11 @@
   padding: 10px var(--sp-gutter); background: #FFFFFF; border-bottom: 1px solid #C9D3DC; }
 .sp-logo { font-family: var(--font-label); font-weight: 700; font-size: 20px; letter-spacing: .04em; color: #1F2A33; text-decoration: none; }
 .sp-mbtn { background: #FFFFFF; border: 1px solid #C9D3DC; border-radius: 8px; padding: 6px 12px; font: inherit; font-size: 14px; color: #1F2A33; }
-.sp-menu { display: none; border-bottom: 1px solid #C9D3DC; background: #FFFFFF; }
+/* メニューはヘッダーのすぐ下に固定して出す。ページの下で押しても画面に出るように (2026-12-13 Sho 指示)。
+   ヘッダーの高さは約59px。メニューが画面より長いときはメニューの中だけスクロールする */
+.sp-menu { display: none; position: fixed; top: 58px; left: 0; right: 0; z-index: 49;
+  max-height: calc(100vh - 58px); max-height: calc(100dvh - 58px); overflow-y: auto; overscroll-behavior: contain;
+  border-bottom: 1px solid #C9D3DC; background: #FFFFFF; box-shadow: 0 8px 16px rgba(31, 42, 51, .12); }
 .sp-menu.on { display: block; }
 .sp-menu ul { list-style: none; margin: 0; padding: 4px var(--sp-gutter) 12px; }
 .sp-menu li a { display: block; padding: 11px 0; border-bottom: 1px solid #EEF2F5; color: #1F2A33; text-decoration: none; font-size: 15px; }
