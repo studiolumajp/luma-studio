@@ -271,6 +271,7 @@ document.documentElement.classList.add('js');
 (function(){
   var b=document.querySelector('.sp-mbtn'),m=document.getElementById('sp-menu');
   if(b&&m)b.addEventListener('click',function(){var on=m.classList.toggle('on');b.setAttribute('aria-expanded',String(on));});
+  if(b&&m)m.addEventListener('click',function(e){if(e.target.closest('a[href^="#"]')){m.classList.remove('on');b.setAttribute('aria-expanded','false');}});
   [].forEach.call(document.querySelectorAll('.sp-more'),function(x){
     x.addEventListener('click',function(){
       [].forEach.call(x.previousElementSibling.querySelectorAll(':scope > [data-sp-hide]'),function(k){k.removeAttribute('data-sp-hide');});
